@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "name": "Cupom Teste",
+    "description": "Teste de desconto",
+    "category": "Donuts",
+    "unit": "Unidade",
+    "price": 50,
+    "discountPercent": 20,
+    "priceFinal": 40,
+    "active": true,
+    "image": "teste.png"
+  },
+  {
+    "id": 2,
+    "name": "Cupom Teste",
+    "description": "Teste de desconto",
+    "category": "Donuts",
+    "unit": "Unidade",
+    "price": 50,
+    "discountPercent": 20,
+    "priceFinal": 40,
+    "active": true,
+    "image": "teste.png"
+  },
+  {
+    "id": 3,
+    "name": "Cupom Teste",
+    "description": "Teste de desconto",
+    "category": "Donuts",
+    "unit": "Unidade",
+    "price": 50,
+    "discountPercent": 20,
+    "priceFinal": 40,
+    "active": true,
+    "image": "default.png"
+  },
+  {
+    "id": 4,
+    "name": "Cupom Teste",
+    "description": "Teste de desconto",
+    "category": "Donuts",
+    "unit": "Unidade",
+    "price": 50,
+    "discountPercent": 20,
+    "priceFinal": 40,
+    "active": true,
+    "image": "default.png"
+  },
+  {
+    "id": 5,
+    "name": "Donut teste ",
+    "description": "teste",
+    "category": "Geral",
+    "unit": "Unidade",
+    "price": "25",
+    "discountPercent": "4",
+    "priceFinal": 24,
+    "active": true,
+    "image": "SimpleDonut.png"
+  },
+  {
+    "id": 6,
+    "name": "teste ",
+    "description": "testando",
+    "category": "Geral",
+    "unit": "Unidade",
+    "price": "15",
+    "discountPercent": "2",
+    "priceFinal": 14.7,
+    "active": true,
+    "image": "default.png"
+  },
+  {
+    "id": 7,
+    "name": "testando desconto",
+    "description": "testando desconto",
+    "category": "Geral",
+    "unit": "Unidade",
+    "price": "27",
+    "discountPercent": "10",
+    "priceFinal": 24.3,
+    "active": true,
+    "image": "default.png"
+  },
+  {
+    "id": 8,
+    "name": "teste ativo",
+    "description": "teste ativo",
+    "category": "Geral",
+    "unit": "Unidade",
+    "price": "20",
+    "discountPercent": "10",
+    "priceFinal": 18,
+    "active": false,
+    "image": "default.png"
+  }
+  
+  
+]
